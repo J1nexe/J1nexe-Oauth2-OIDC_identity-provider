@@ -1,31 +1,40 @@
-# Rust build artifacts
+# Rust build artifacts (both projects)
 /target/
 **/target/
 
-# Cargo lock files (optional - some projects commit these)
+# Backend: Laravel for Rust + Inertia/React/TypeScript
+identity_provider_backend/node_modules/
+identity_provider_backend/public/build/
+identity_provider_backend/public/hot
+identity_provider_backend/.vite/
+identity_provider_backend/storage/framework/sessions/
+identity_provider_backend/.cargo/config.local.toml
+identity_provider_backend/.env
+identity_provider_backend/.env.backup
+identity_provider_backend/.env.production
+identity_provider_backend/.env.local
+identity_provider_backend/*.log
+
+# Frontend: Dioxus (pure Rust, no Node.js)
+# target/ already covered above
+
+# Cargo lock files (optional - typically committed for reproducible builds)
 # Cargo.lock
 
-# Rust analyzer cache
-rust-analyzer/
-
-# IDE files
+# IDE/Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
+.zed/
+.cursor/
+.codex/
+.nova/
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Environment files
-.env
-.env.local
-.env.*.local
-
 # Logs
 *.log
 logs/
-
-# Coverage reports
-coverage/
