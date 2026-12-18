@@ -1,6 +1,14 @@
-use laravel::prelude::*;
+use laravel::queue::{Queueable, job};
 
-pub async fn auth_worker(username: String, password: String){
-    println!("Authenticating user {}", username);
-    
+#[derive(Queueable)]
+pub struct RegisterUserJob{
+    pub username: String,
+    pub password: String,
+}
+
+#[job]
+impl RegisterUserJob{   
+    pub async fn handle(self){
+        
+    }
 }
